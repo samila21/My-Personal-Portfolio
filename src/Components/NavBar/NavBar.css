@@ -1,0 +1,129 @@
+/* ===== Navbar Styles ===== */
+
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: transparent;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  z-index: 1000;
+}
+
+.header--scrolled {
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* Navbar container */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+ 
+}
+
+.brand {
+  font-size: 24px;
+  font-weight: bold;
+  color: rgb(115, 1, 140);
+  font-weight: 800;
+}
+
+/* Nav links */
+.nav__list {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  
+}
+
+.nav__list li a {
+  text-decoration: none;
+  color:rgb(115, 1, 140);
+  font-size: 20px;
+  transition: color 0.3s ease;
+  position: relative;
+  font-weight: 500;
+
+}
+.nav__list li a::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 0;
+    height: 2px;
+    background: purple;
+    transition: width 0.3s ease;
+}
+
+.nav__list li a:hover::after{
+    width: 100%;
+}
+/* Mobile menu toggle */
+.nav__toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 26px;
+  color: rgb(75, 0, 75);
+  cursor: pointer;
+  z-index: 1100;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .nav__list {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    flex-direction: column;
+    background: white;
+    width: 220px;
+    padding: 20px;
+    gap: 20px;
+    display: none;
+  }
+
+  .nav__list--open {
+    display: flex;
+    
+  }
+
+  .nav__toggle {
+    display: block;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,78 @@
+/* ===== Contact Section ===== */
+.contact {
+  padding: 80px 20px;
+  background: #fff;
+}
+
+.contact__container {
+  max-width: 600px;
+  margin: auto;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: bold;
+  color: purple;
+  margin-bottom: 30px;
+}
+
+/* Contact Form */
+.contact__form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact__form input,
+.contact__form textarea {
+  padding: 12px 15px;
+  border: 2px solid purple;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  resize: none;
+  transition: border-color 0.3s;
+}
+
+.contact__form input:focus,
+.contact__form textarea:focus {
+  border-color: #ff66cc;
+}
+
+/* Send Button */
+.contact__form .btn {
+  padding: 10px 20px;
+  background: purple;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.contact__form .btn:hover {
+  background: #ff66cc;
+}
+
+/* Success Message */
+.success-msg {
+  margin-top: 15px;
+  color: green;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .contact__form input,
+  .contact__form textarea {
+    font-size: 13px;
+    padding: 10px 12px;
+  }
+
+  .contact__form .btn {
+    font-size: 14px;
+  }
+}

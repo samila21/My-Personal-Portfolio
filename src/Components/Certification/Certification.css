@@ -1,0 +1,78 @@
+/* ===== Certifications Section ===== */
+.certifications {
+  padding: 80px 20px;
+  background: #f9f9ff;
+}
+
+.certifications__container {
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: bold;
+  color: purple;
+  margin-bottom: 40px;
+}
+
+/* Grid layout */
+.certifications__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+/* Certification Card */
+.certification__card {
+  background: white;
+  border: 2px solid purple;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s, background 0.3s;
+}
+
+.certification__card:hover {
+  transform: translateY(-5px);
+  background: #f2e6ff;
+}
+
+.certification__card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.certification__card p {
+  font-size: 14px;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+/* Button */
+.certification__card .btn {
+  display: inline-block;
+  background: purple;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.certification__card .btn:hover {
+  background: #ff66cc;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .certification__card h3 {
+    font-size: 16px;
+  }
+
+  .certification__card p {
+    font-size: 13px;
+  }
+}
