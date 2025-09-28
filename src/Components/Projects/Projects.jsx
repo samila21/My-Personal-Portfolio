@@ -110,7 +110,7 @@ export default function Projects() {
       title: "AI Blog App",
       category: "fullstack",
       img: project_12,
-      demo: "https://www.figma.com/proto/Y6XTANy5u29dbrsOvVLrT5/Untitled?node-id=0-1&t=8ApmMyOeR9lseo6e-1",
+      github: "https://github.com/samila21/AI-Blog-App.git",
     },
   ];
 
