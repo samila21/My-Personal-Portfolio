@@ -28,7 +28,7 @@ export default function Home() {
           <h1>
             I'm <span>Samila</span>
           </h1>
-          <h2>Web Developer</h2>
+          <h2>Full Stack Developer</h2>
           <p>
             Passionate about building modern, responsive, and user-friendly Web
             Applications.
@@ -65,7 +65,7 @@ export default function Home() {
 
           {/* Resume Button */}
           <motion.a
-            href="https://drive.google.com/file/d/1Bkf9G7q6QVMJM0a7pM10lTmQ9YT0z-Qv/view?usp=drive_link"
+            href="https://drive.google.com/file/d/1Xwtt6sQJUwxc1kdLN9tnGM1mN6BciU2J/view?usp=sharing"
             className="btn"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}

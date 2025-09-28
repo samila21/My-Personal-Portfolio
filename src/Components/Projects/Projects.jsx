@@ -20,7 +20,7 @@ export default function Projects() {
   const [filter, setFilter] = useState("all");
 
   const projectsData = [
-    // ===== JavaScript Projects (4) =====
+    // ===== JavaScript Projects (5) =====
     {
       id: 1,
       title: "Text To Voice Generator",
@@ -61,9 +61,8 @@ export default function Projects() {
       github: "https://github.com/samila21/Image-Search-App.git",
       demo: "https://samila21.github.io/Image-Search-App/",
     },
-   
 
-    // ===== React Projects (4) =====
+    // ===== React Projects (5) =====
     {
       id: 7,
       title: "College Website",
@@ -105,15 +104,14 @@ export default function Projects() {
       demo: "https://github.com/samila21/AI-Hospital-Management-System-.git",
     },
 
-    // ===== Figma Projects (2) =====
+    // ===== Full Stack Projects (1) =====
     {
       id: 12,
-      title: "Skincare App UI",
-      category: "figma",
+      title: "AI Blog App",
+      category: "fullstack",
       img: project_12,
       demo: "https://www.figma.com/proto/Y6XTANy5u29dbrsOvVLrT5/Untitled?node-id=0-1&t=8ApmMyOeR9lseo6e-1",
     },
-   
   ];
 
   const filteredProjects =
@@ -141,10 +139,10 @@ export default function Projects() {
             React
           </button>
           <button
-            className={filter === "figma" ? "active" : ""}
-            onClick={() => setFilter("figma")}
+            className={filter === "fullstack" ? "active" : ""}
+            onClick={() => setFilter("fullstack")}
           >
-            Figma
+            Full Stack
           </button>
           <button
             className={filter === "all" ? "active" : ""}
@@ -162,12 +160,16 @@ export default function Projects() {
               <div className="project__overlay">
                 <h3>{project.title}</h3>
                 <div className="project__icons">
-                  <a href={project.github} target="_blank" rel="noreferrer">
-                    <FaGithub />
-                  </a>
-                  <a href={project.demo} target="_blank" rel="noreferrer">
-                    <FaExternalLinkAlt />
-                  </a>
+                  {project.github && (
+                    <a href={project.github} target="_blank" rel="noreferrer">
+                      <FaGithub />
+                    </a>
+                  )}
+                  {project.demo && (
+                    <a href={project.demo} target="_blank" rel="noreferrer">
+                      <FaExternalLinkAlt />
+                    </a>
+                  )}
                 </div>
               </div>
             </div>

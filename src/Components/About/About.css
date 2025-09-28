@@ -72,6 +72,9 @@
 .skill__icon.tailwind { color: #1572b6; }
 .skill__icon.git { color: #F05032; }
 .skill__icon.github { color: #181717; }
+.skill__icon.node { color: #339933; }      /* Node.js green */
+.skill__icon.express { color: #000000; }   /* Express black */
+.skill__icon.mongodb { color: #47A248; }   /* MongoDB green */
 
 
 .skill p {
